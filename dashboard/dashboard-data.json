@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-23T18:58:18Z",
+  "updated": "2026-11-30T19:57:03Z",
   "acquisition": {
     "7d": {
       "downloads": null,
@@ -38,7 +38,14 @@
     "rating": 5,
     "reviewCount": 1,
     "prevWeekReviewCount": null,
-    "latestReviews": []
+    "latestReviews": [
+      {
+        "rating": 5,
+        "author": "Dctrkw",
+        "title": "Works!",
+        "body": "After MSLens retired I was struggling to find an app to save whiteboards as jpg\u2019s on my phone. Many apps save pdfs, but my workflow needs jpg\u2019s. So glad this works well."
+      }
+    ]
   },
   "reddit": [
     {
